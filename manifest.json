@@ -1,7 +1,7 @@
 {
  "description": "Index de tous les sons du dépôt yotiitaming/sfx. Chaque 'url' est directement lisible.",
  "base_url": "https://yotiitaming.github.io/sfx/",
- "count": 223,
+ "count": 225,
  "tree": {
   "name": "sons",
   "path": "sons/",
@@ -121,6 +121,11 @@
           "folders": [],
           "files": [
            {
+            "name": "organic_ShotRelease_v1.mp3",
+            "path": "sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v1.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v1.mp3"
+           },
+           {
             "name": "organic_ShotRelease_v2.mp3",
             "path": "sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v2.mp3",
             "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v2.mp3"
@@ -129,6 +134,19 @@
             "name": "organic_ShotRelease_v3.mp3",
             "path": "sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v3.mp3",
             "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v3.mp3"
+           }
+          ]
+         },
+         {
+          "name": "SlingshotStretch",
+          "path": "sons/BASKETBALL_3D_RIG_v1/organic/Ball/SlingshotStretch/",
+          "index": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/SlingshotStretch/",
+          "folders": [],
+          "files": [
+           {
+            "name": "organic_SlingshotStretch_v1.mp3",
+            "path": "sons/BASKETBALL_3D_RIG_v1/organic/Ball/SlingshotStretch/organic_SlingshotStretch_v1.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/SlingshotStretch/organic_SlingshotStretch_v1.mp3"
            }
           ]
          }
@@ -1882,8 +1900,10 @@
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/PassBounce/organic_PassBounce_v1.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/PassBounce/organic_PassBounce_v2.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/PassBounce/organic_PassBounce_v3.mp3",
+  "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v1.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v2.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/ShotRelease/organic_ShotRelease_v3.mp3",
+  "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Ball/SlingshotStretch/organic_SlingshotStretch_v1.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownGo/organic_CountdownGo_v1.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownGo/organic_CountdownGo_v2.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownTick/organic_CountdownTick_v10.mp3",
