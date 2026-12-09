@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CountdownGo</title><style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--accent:#2563eb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161514;--fg:#f5f5f4;--muted:#a8a29e;--line:#2e2c2a;--card:#1f1d1c;--accent:#60a5fa}}
+:root[data-theme="dark"]{--bg:#161514;--fg:#f5f5f4;--muted:#a8a29e;--line:#2e2c2a;--card:#1f1d1c;--accent:#60a5fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:20px;margin:0 0 4px;word-break:break-word}
+.crumbs{color:var(--muted);font-size:13px;margin-bottom:20px;word-break:break-word}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:24px 0 8px}
+ul{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+li{padding:10px 14px;border-top:1px solid var(--line)}li:first-child{border-top:0}
+.dir a{font-weight:600}.count{color:var(--muted);font-size:13px;margin-left:6px}
+.file .name{font-weight:600;word-break:break-all}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}
+audio{height:34px;max-width:100%}
+.url{font:12px ui-monospace,monospace;color:var(--muted);word-break:break-all;margin-top:4px}
+button{font:inherit;font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);cursor:pointer}
+</style></head><body><main>
+<h1>CountdownGo</h1><div class="crumbs"><a href="../../../../../">sfx</a> / <a href="../../../../">sons</a> / <a href="../../../">BASKETBALL_3D_RIG_v1</a> / <a href="../../">organic</a> / <a href="../">Countdown</a> / <a href="./">CountdownGo</a> · <a href="../../../../../manifest.json">manifest.json</a></div>
+<h2>Fichiers</h2><ul>
+<li class="file"><div class="name">organic_CountdownGo_v1.mp3</div><div class="row"><audio controls preload="none" src="organic_CountdownGo_v1.mp3"></audio><button data-url="https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownGo/organic_CountdownGo_v1.mp3">Copier le lien</button></div><div class="url">https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownGo/organic_CountdownGo_v1.mp3</div></li>
+<li class="file"><div class="name">organic_CountdownGo_v2.mp3</div><div class="row"><audio controls preload="none" src="organic_CountdownGo_v2.mp3"></audio><button data-url="https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownGo/organic_CountdownGo_v2.mp3">Copier le lien</button></div><div class="url">https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Countdown/CountdownGo/organic_CountdownGo_v2.mp3</div></li>
+</ul>
+</main><script>
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-url]');if(!b)return;
+navigator.clipboard.writeText(b.dataset.url).then(()=>{const t=b.textContent;b.textContent='Copié';setTimeout(()=>b.textContent=t,1200)});});
+document.addEventListener('play',e=>{document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()})},true);
+</script></body></html>
