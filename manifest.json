@@ -1,7 +1,7 @@
 {
  "description": "Index de tous les sons du dépôt yotiitaming/sfx. Chaque 'url' est directement lisible.",
  "base_url": "https://yotiitaming.github.io/sfx/",
- "count": 225,
+ "count": 228,
  "tree": {
   "name": "sons",
   "path": "sons/",
@@ -398,6 +398,21 @@
           "index": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/",
           "folders": [],
           "files": [
+           {
+            "name": "organic_NetSwish_celebration-A.mp3",
+            "path": "sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-A.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-A.mp3"
+           },
+           {
+            "name": "organic_NetSwish_celebration-B.mp3",
+            "path": "sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-B.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-B.mp3"
+           },
+           {
+            "name": "organic_NetSwish_celebration-C.mp3",
+            "path": "sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-C.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-C.mp3"
+           },
            {
             "name": "organic_NetSwish_v1.mp3",
             "path": "sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_v1.mp3",
@@ -1930,6 +1945,9 @@
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/BackboardHit/organic_BackboardHit_v2.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/BackboardHit/organic_BackboardHit_v3.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/HoopMove/organic_HoopMove_v1.mp3",
+  "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-A.mp3",
+  "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-B.mp3",
+  "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_celebration-C.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_v1.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/NetSwish/organic_NetSwish_v3.mp3",
   "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic/Hoop/RimHit/organic_RimHit_v1.mp3",
