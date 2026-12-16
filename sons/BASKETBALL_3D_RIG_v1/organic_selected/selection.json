@@ -1,0 +1,38 @@
+{
+ "pack": "BASKETBALL_3D_RIG_v1",
+ "style": "organic",
+ "status": "validated selection 2026-12-16",
+ "slots": {
+  "Ball": {
+   "BallBounce": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Ball/BallBounce/organic_BallBounce_v1.mp3",
+   "BallCatch": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Ball/BallCatch/organic_BallCatch_v1.mp3",
+   "BallGrab": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Ball/BallGrab/organic_BallGrab_v2.mp3",
+   "PassBounce": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Ball/PassBounce/organic_PassBounce_v1.mp3",
+   "ShotRelease": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Ball/ShotRelease/organic_ShotRelease_v2.mp3",
+   "SlingshotStretch": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Ball/SlingshotStretch/organic_SlingshotStretch_v1.mp3"
+  },
+  "Countdown": {
+   "CountdownGo": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Countdown/CountdownGo/organic_CountdownGo_v1.mp3",
+   "CountdownTick": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Countdown/CountdownTick/organic_CountdownTick_v10.mp3"
+  },
+  "Crowd": {
+   "AmbientCrowdLoop": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Crowd/AmbientCrowdLoop/organic_AmbientCrowdLoop_v1.mp3",
+   "CrowdCheer": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Crowd/CrowdCheer/organic_CrowdCheer_v1.mp3",
+   "CrowdGroan": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Crowd/CrowdGroan/organic_CrowdGroan_v1.mp3",
+   "ScoreCelebration": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Crowd/ScoreCelebration/organic_ScoreCelebration_v1.mp3",
+   "ShotMissed": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Crowd/ShotMissed/organic_ShotMissed_v1.mp3"
+  },
+  "Game": {
+   "Buzzer": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Game/Buzzer/organic_Buzzer_v1.mp3",
+   "GameEnd": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Game/GameEnd/organic_GameEnd_v1.mp3",
+   "Intro": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Game/Intro/organic_Intro_v1.mp3"
+  },
+  "Hoop": {
+   "BackboardHit": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Hoop/BackboardHit/organic_BackboardHit_v1.mp3",
+   "HoopMove": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Hoop/HoopMove/organic_HoopMove_v1.mp3",
+   "NetSwish": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Hoop/NetSwish/organic_NetSwish_v3.mp3",
+   "RimHit": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Hoop/RimHit/organic_RimHit_v1.mp3",
+   "Swish": "https://yotiitaming.github.io/sfx/sons/BASKETBALL_3D_RIG_v1/organic_selected/Hoop/Swish/organic_Swish_v1.mp3"
+  }
+ }
+}

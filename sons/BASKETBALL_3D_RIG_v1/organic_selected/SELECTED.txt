@@ -1,0 +1,23 @@
+Selected version of each sound (only these are in this ZIP)
+
+Basketball / Countdown / CountdownTick / organic: V10 (default, nothing chosen)
+Basketball / Countdown / CountdownGo / organic: V1 (default, nothing chosen)
+Basketball / Game / Intro / organic: V1 (default, nothing chosen)
+Basketball / Game / Buzzer / organic: V1 (default, nothing chosen)
+Basketball / Game / GameEnd / organic: V1 (default, nothing chosen)
+Basketball / Ball / BallGrab / organic: V2
+Basketball / Ball / SlingshotStretch / organic: V1 (default, nothing chosen)
+Basketball / Ball / ShotRelease / organic: V2
+Basketball / Ball / BallBounce / organic: V1 (default, nothing chosen)
+Basketball / Ball / PassBounce / organic: V1 (default, nothing chosen)
+Basketball / Ball / BallCatch / organic: V1 (default, nothing chosen)
+Basketball / Hoop / RimHit / organic: V1 (default, nothing chosen)
+Basketball / Hoop / BackboardHit / organic: V1 (default, nothing chosen)
+Basketball / Hoop / NetSwish / organic: V3
+Basketball / Hoop / Swish / organic: V1 (default, nothing chosen)
+Basketball / Hoop / HoopMove / organic: V1 (default, nothing chosen)
+Basketball / Crowd / CrowdCheer / organic: V1 (default, nothing chosen)
+Basketball / Crowd / ScoreCelebration / organic: V1 (default, nothing chosen)
+Basketball / Crowd / ShotMissed / organic: V1 (default, nothing chosen)
+Basketball / Crowd / CrowdGroan / organic: V1 (default, nothing chosen)
+Basketball / Crowd / AmbientCrowdLoop / organic: V1 (default, nothing chosen)
