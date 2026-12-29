@@ -2,6 +2,8 @@
 
 Sons du Football pour la Sound Rig.
 
+Sélection validée (organic) : `organic_selected/selection.json`
+
 Même organisation que `BASKETBALL_3D_RIG_v1` :
 `<style>/<Catégorie>/<Emplacement>/<style>_<Emplacement>_vN.mp3`
 
