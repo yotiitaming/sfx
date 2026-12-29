@@ -1,0 +1,19 @@
+Selected version of each sound (only these are in this ZIP)
+
+Football / Countdown / CountdownTick / organic: V1 (default, nothing chosen)
+Football / Countdown / CountdownFinish / organic: V1 (default, nothing chosen)
+Football / Game / GameStart / organic: V5
+Football / Game / TimerFinished / organic: V7
+Football / Game / TimesUp / organic: V1 (default, nothing chosen)
+Football / Shot / ShotStart / organic: V5
+Football / Shot / FrameHit / organic: V7
+Football / Shot / BallLanding / organic: V1 (default, nothing chosen)
+Football / Shot / GoalScored / organic: V1 (default, nothing chosen)
+Football / Shot / NetRustle / organic: V1 (default, nothing chosen)
+Football / Shot / TargetPop / organic: V1 (default, nothing chosen)
+Football / Keeper / ShotSaved / organic: V1 (default, nothing chosen)
+Football / Keeper / GloveSmack / organic: V1 (default, nothing chosen)
+Football / Keeper / ShotMissed / organic: V1 (default, nothing chosen)
+Football / Crowd / CrowdCheer / organic: V1 (default, nothing chosen)
+Football / Crowd / CrowdGroan / organic: V1 (default, nothing chosen)
+Football / Crowd / AmbientCrowdLoop / organic: V1 (default, nothing chosen)
