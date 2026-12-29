@@ -21,3 +21,4 @@ Football / Crowd / AmbientCrowdLoop / organic: V20
 Remplacements du 29 déc. (même nom de fichier, URL inchangée) :
 Shot / BallLanding : contenu = football_BallLanding_classique_v2_edit
 Keeper / ShotSaved : contenu = football_ShotSaved_classique_v5_edit
+Shot / GoalScored : contenu = organic_ScoreCelebration_v1 (envoyé le 29 déc.)
