@@ -21,3 +21,5 @@ Basketball / Crowd / ScoreCelebration / organic: V1 (default, nothing chosen)
 Basketball / Crowd / ShotMissed / organic: V1 (default, nothing chosen)
 Basketball / Crowd / CrowdGroan / organic: V1 (default, nothing chosen)
 Basketball / Crowd / AmbientCrowdLoop / organic: V1 (default, nothing chosen)
+
+Remplacement du 29 déc. : Crowd / ScoreCelebration = nouvelle prise organic_ScoreCelebration_v1
