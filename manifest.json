@@ -1,7 +1,7 @@
 {
  "description": "Index de tous les sons du dépôt yotiitaming/sfx. Chaque 'url' est directement lisible.",
  "base_url": "https://yotiitaming.github.io/sfx/",
- "count": 266,
+ "count": 273,
  "tree": {
   "name": "sons",
   "path": "sons/",
@@ -1504,6 +1504,137 @@
     "files": []
    },
    {
+    "name": "SCRATCH_3D_RIG_v1",
+    "path": "sons/SCRATCH_3D_RIG_v1/",
+    "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/",
+    "folders": [
+     {
+      "name": "tabletop_selected",
+      "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/",
+      "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/",
+      "folders": [
+       {
+        "name": "Card",
+        "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/",
+        "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/",
+        "folders": [
+         {
+          "name": "CardApparition",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/CardApparition/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/CardApparition/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_CardApparition_v1.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/CardApparition/tabletop_CardApparition_v1.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/CardApparition/tabletop_CardApparition_v1.mp3"
+           }
+          ]
+         }
+        ],
+        "files": []
+       },
+       {
+        "name": "Result",
+        "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/",
+        "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/",
+        "folders": [
+         {
+          "name": "Confetti",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Confetti/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Confetti/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_Confetti_v2.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Confetti/tabletop_Confetti_v2.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Confetti/tabletop_Confetti_v2.mp3"
+           }
+          ]
+         },
+         {
+          "name": "Lose",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Lose/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Lose/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_Lose_v1.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Lose/tabletop_Lose_v1.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Lose/tabletop_Lose_v1.mp3"
+           }
+          ]
+         },
+         {
+          "name": "Win",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Win/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Win/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_Win_v1.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Win/tabletop_Win_v1.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Win/tabletop_Win_v1.mp3"
+           }
+          ]
+         }
+        ],
+        "files": []
+       },
+       {
+        "name": "Scratch",
+        "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/",
+        "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/",
+        "folders": [
+         {
+          "name": "CardRevealMiss",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealMiss/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealMiss/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_CardRevealMiss_v2.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealMiss/tabletop_CardRevealMiss_v2.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealMiss/tabletop_CardRevealMiss_v2.mp3"
+           }
+          ]
+         },
+         {
+          "name": "CardRevealWin",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealWin/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealWin/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_CardRevealWin_v2.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealWin/tabletop_CardRevealWin_v2.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealWin/tabletop_CardRevealWin_v2.mp3"
+           }
+          ]
+         },
+         {
+          "name": "ScratchLoop",
+          "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/ScratchLoop/",
+          "index": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/ScratchLoop/",
+          "folders": [],
+          "files": [
+           {
+            "name": "tabletop_ScratchLoop_v6.mp3",
+            "path": "sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/ScratchLoop/tabletop_ScratchLoop_v6.mp3",
+            "url": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/ScratchLoop/tabletop_ScratchLoop_v6.mp3"
+           }
+          ]
+         }
+        ],
+        "files": []
+       }
+      ],
+      "files": []
+     }
+    ],
+    "files": []
+   },
+   {
     "name": "trimmed",
     "path": "sons/trimmed/",
     "index": "https://yotiitaming.github.io/sfx/sons/trimmed/",
@@ -2637,6 +2768,13 @@
   "https://yotiitaming.github.io/sfx/sons/FOOTBALL_3D_RIG_v1/organic_selected/Shot/NetRustle/organic_NetRustle_v2.mp3",
   "https://yotiitaming.github.io/sfx/sons/FOOTBALL_3D_RIG_v1/organic_selected/Shot/ShotStart/organic_ShotStart_v5.mp3",
   "https://yotiitaming.github.io/sfx/sons/FOOTBALL_3D_RIG_v1/organic_selected/Shot/TargetPop/organic_TargetPop_v1.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/CardApparition/tabletop_CardApparition_v1.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Confetti/tabletop_Confetti_v2.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Lose/tabletop_Lose_v1.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Win/tabletop_Win_v1.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealMiss/tabletop_CardRevealMiss_v2.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealWin/tabletop_CardRevealWin_v2.mp3",
+  "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/ScratchLoop/tabletop_ScratchLoop_v6.mp3",
   "https://yotiitaming.github.io/sfx/sons/trimmed/Common_Proposals/Confetti/MP3/Common_Confetti_digital_v1.mp3",
   "https://yotiitaming.github.io/sfx/sons/trimmed/Common_Proposals/Confetti/MP3/Common_Confetti_digital_v2.mp3",
   "https://yotiitaming.github.io/sfx/sons/trimmed/Common_Proposals/Confetti/MP3/Common_Confetti_dryorganic_v1.mp3",

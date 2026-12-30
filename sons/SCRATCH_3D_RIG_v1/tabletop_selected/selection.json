@@ -1,0 +1,20 @@
+{
+ "pack": "SCRATCH_3D_RIG_v1",
+ "style": "tabletop",
+ "status": "validated selection",
+ "slots": {
+  "Card": {
+   "CardApparition": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Card/CardApparition/tabletop_CardApparition_v1.mp3"
+  },
+  "Result": {
+   "Confetti": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Confetti/tabletop_Confetti_v2.mp3",
+   "Lose": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Lose/tabletop_Lose_v1.mp3",
+   "Win": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Result/Win/tabletop_Win_v1.mp3"
+  },
+  "Scratch": {
+   "CardRevealMiss": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealMiss/tabletop_CardRevealMiss_v2.mp3",
+   "CardRevealWin": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/CardRevealWin/tabletop_CardRevealWin_v2.mp3",
+   "ScratchLoop": "https://yotiitaming.github.io/sfx/sons/SCRATCH_3D_RIG_v1/tabletop_selected/Scratch/ScratchLoop/tabletop_ScratchLoop_v6.mp3"
+  }
+ }
+}

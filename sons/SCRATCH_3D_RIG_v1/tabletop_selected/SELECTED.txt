@@ -1,0 +1,9 @@
+Selected version of each sound (only these are in this ZIP)
+
+Scratch / Card / CardApparition / tabletop: V1 (default, nothing chosen)
+Scratch / Scratch / ScratchLoop / tabletop: V6
+Scratch / Scratch / CardRevealWin / tabletop: V2
+Scratch / Scratch / CardRevealMiss / tabletop: V2 (default, nothing chosen)
+Scratch / Result / Win / tabletop: V1 (default, nothing chosen)
+Scratch / Result / Lose / tabletop: V1 (default, nothing chosen)
+Scratch / Result / Confetti / tabletop: V2
